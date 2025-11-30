@@ -1,0 +1,54 @@
+2025/11/30 10:23:20 Worker 1 started.
+2025/11/30 10:23:20 Worker 3 started.
+2025/11/30 10:23:20 Worker 2 started.
+2025/11/30 10:23:20 Worker 2 received task 3
+2025/11/30 10:23:20 Worker 1 received task 1
+2025/11/30 10:23:20 Worker 3 received task 2
+2025/11/30 10:23:21 Worker 3 completed task 2
+2025/11/30 10:23:21 Worker 3 received task 4
+2025/11/30 10:23:21 Worker 2 completed task 3
+2025/11/30 10:23:21 Worker 1 completed task 1
+2025/11/30 10:23:21 Worker 2 received task 5
+2025/11/30 10:23:21 Worker 1 received task 6
+2025/11/30 10:23:21 Worker 1 completed task 6
+2025/11/30 10:23:21 Worker 1 received task 7
+2025/11/30 10:23:21 Worker 2 completed task 5
+2025/11/30 10:23:21 Worker 3 completed task 4
+2025/11/30 10:23:21 Worker 2 received task 8
+2025/11/30 10:23:21 Worker 3 received task 9
+2025/11/30 10:23:22 Worker 2 completed task 8
+2025/11/30 10:23:22 Worker 3 completed task 9
+2025/11/30 10:23:22 Worker 2 received task 10
+2025/11/30 10:23:22 Worker 1 completed task 7
+2025/11/30 10:23:22 Worker 3 exiting.
+2025/11/30 10:23:22 Worker 1 exiting.
+2025/11/30 10:23:22 Worker 2 completed task 10
+2025/11/30 10:23:22 Worker 2 exiting.
+2025/11/30 10:23:22 All tasks processed successfully.
+2025/11/30 10:34:14 Worker 2 started.
+2025/11/30 10:34:14 Worker 2 received task 1
+2025/11/30 10:34:14 Worker 3 started.
+2025/11/30 10:34:14 Worker 3 received task 2
+2025/11/30 10:34:14 Worker 1 started.
+2025/11/30 10:34:14 Worker 1 received task 3
+2025/11/30 10:34:15 Worker 3 completed task 2
+2025/11/30 10:34:15 Worker 3 received task 4
+2025/11/30 10:34:15 Worker 1 completed task 3
+2025/11/30 10:34:15 Worker 2 completed task 1
+2025/11/30 10:34:15 Worker 1 received task 5
+2025/11/30 10:34:15 Worker 2 received task 6
+2025/11/30 10:34:15 Worker 3 completed task 4
+2025/11/30 10:34:15 Worker 3 received task 7
+2025/11/30 10:34:15 Worker 1 completed task 5
+2025/11/30 10:34:15 Worker 2 completed task 6
+2025/11/30 10:34:15 Worker 1 received task 8
+2025/11/30 10:34:15 Worker 2 received task 9
+2025/11/30 10:34:16 Worker 2 completed task 9
+2025/11/30 10:34:16 Worker 2 received task 10
+2025/11/30 10:34:16 Worker 1 completed task 8
+2025/11/30 10:34:16 Worker 3 completed task 7
+2025/11/30 10:34:16 Worker 1 exiting.
+2025/11/30 10:34:16 Worker 3 exiting.
+2025/11/30 10:34:16 Worker 2 completed task 10
+2025/11/30 10:34:16 Worker 2 exiting.
+2025/11/30 10:34:16 All tasks processed successfully.

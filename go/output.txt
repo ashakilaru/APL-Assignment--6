@@ -1,0 +1,10 @@
+[Worker 3] Task 2 processed: Data 2
+[Worker 1] Task 3 processed: Data 3
+[Worker 2] Task 1 processed: Data 1
+[Worker 3] Task 4 processed: Data 4
+[Worker 1] Task 5 processed: Data 5
+[Worker 2] Task 6 processed: Data 6
+[Worker 2] Task 9 processed: Data 9
+[Worker 1] Task 8 processed: Data 8
+[Worker 3] Task 7 processed: Data 7
+[Worker 2] Task 10 processed: Data 10
